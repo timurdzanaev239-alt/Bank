@@ -59,7 +59,8 @@ namespace Bank
             BankAccount ba = new BankAccount("Mr. Bryan Walton", 11.99);
             ba.Credit(5.77);
             ba.Debit(11.22);
-            Console.WriteLine("Balance MAIN: ${0}", ba.Balance);
+            Console.WriteLine("Balance FINAL_TEST: ${0}", ba.Balance);
+
         }
     }
 }
