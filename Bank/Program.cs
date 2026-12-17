@@ -12,6 +12,7 @@ namespace Bank
 
         private readonly string m_customerName;
         private double m_balance;
+        // Комментарий для проверки коммита
 
         private BankAccount() { }
 
